@@ -32,28 +32,28 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-08-01 by South African Revenue Service (average exchange rates) (the API currently flags this table as stale) — 18 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-11-01 by South African Revenue Service (average exchange rates) — 18 rates. Updated 2026-12-07.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | ZAR | monthly_average | 11.4876 |
-| AUD | ZAR | yearly_average | 11.444 |
-| CAD | ZAR | monthly_average | 11.6303 |
-| CAD | ZAR | yearly_average | 12.0147 |
-| CHF | ZAR | monthly_average | 20.0294 |
-| CHF | ZAR | yearly_average | 20.9712 |
-| EUR | ZAR | monthly_average | 18.7557 |
-| EUR | ZAR | yearly_average | 19.3876 |
-| GBP | ZAR | monthly_average | 21.9099 |
-| GBP | ZAR | yearly_average | 22.3459 |
-| HKD | ZAR | monthly_average | 2.0631 |
-| HKD | ZAR | yearly_average | 2.1324 |
-| INR | ZAR | monthly_average | 0.1694 |
-| INR | ZAR | yearly_average | 0.1811 |
-| JPY | ZAR | monthly_average | 0.1018 |
-| JPY | ZAR | yearly_average | 0.1064 |
-| USD | ZAR | monthly_average | 16.1794 |
-| USD | ZAR | yearly_average | 16.6577 |
+| AUD | ZAR | monthly_average | 11.4998 |
+| AUD | ZAR | yearly_average | 11.493 |
+| CAD | ZAR | monthly_average | 11.9445 |
+| CAD | ZAR | yearly_average | 11.8503 |
+| CHF | ZAR | monthly_average | 20.4045 |
+| CHF | ZAR | yearly_average | 20.5679 |
+| EUR | ZAR | monthly_average | 18.7673 |
+| EUR | ZAR | yearly_average | 19.0097 |
+| GBP | ZAR | monthly_average | 22.4647 |
+| GBP | ZAR | yearly_average | 22.0913 |
+| HKD | ZAR | monthly_average | 2.1636 |
+| HKD | ZAR | yearly_average | 2.1039 |
+| INR | ZAR | monthly_average | 0.1814 |
+| INR | ZAR | yearly_average | 0.1759 |
+| JPY | ZAR | monthly_average | 0.1067 |
+| JPY | ZAR | yearly_average | 0.1041 |
+| USD | ZAR | monthly_average | 16.9673 |
+| USD | ZAR | yearly_average | 16.4703 |
 
 </details>
 
